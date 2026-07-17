@@ -1,0 +1,27 @@
+JOHN SMITH
+Software Engineer
+john.smith@email.com | (555) 123-4567 | linkedin.com/in/johnsmith
+
+SUMMARY
+Results-driven software engineer with 5+ years of experience building scalable web applications.
+Passionate about clean code, agile methodologies, and delivering high-impact solutions.
+
+EXPERIENCE
+
+Senior Software Engineer | TechCorp Inc. | 2021 – Present
+• Led development of microservices architecture serving 50K+ daily users
+• Increased API response time by 40% through optimization and caching strategies
+• Mentored team of 4 junior developers and established code review practices
+• Implemented CI/CD pipeline reducing deployment time from 2 hours to 15 minutes
+
+Software Developer | StartupXYZ | 2019 – 2021
+• Built React and Node.js applications from scratch for 3 client projects
+• Developed REST APIs handling $2M+ in monthly transactions
+• Collaborated with cross-functional teams using Agile and Scrum methodologies
+
+EDUCATION
+B.S. Computer Science | State University | 2019
+
+SKILLS
+Python, JavaScript, TypeScript, React, Node.js, Django, Flask, PostgreSQL, MongoDB,
+AWS, Docker, Kubernetes, Git, CI/CD, Agile, Scrum, REST API, Microservices
